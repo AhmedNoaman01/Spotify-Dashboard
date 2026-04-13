@@ -37,4 +37,4 @@ The goal of this project is to demonstrate **data modeling, DAX calculations, Po
 ---
 
 ## 📂 Repository Content
-![Product SCD Flow](https://github.com/AhmedNoaman01/Spotify-Dashboard/blob/main/Image/Pic1.PNG)
+![Product SCD Flow](https://github.com/AhmedNoaman01/Spotify-Dashboard/blob/main/Image/Pic1.png)
